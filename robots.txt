@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.oligoflorasorocaba.com.br/sitemap.xml
